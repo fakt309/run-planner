@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Run Planner
 
-## Getting Started
+![Next.js](https://shields.io/badge/Framework-Next.js-black)
+![React](https://shields.io/badge/Library-React-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://shields.io/badge/Language-TypeScript-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://shields.io/badge/Styles-Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://shields.io/badge/UI-shadcn%2Fui-000000?logo=shadcnui&logoColor=white)
+![Zustand](https://shields.io/badge/State-Zustand-443E38)
 
-First, run the development server:
+🔗 **[Попробовать](https://github.io)**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Веб-приложение для планирования еженедельных пробежек с учётом актуального прогноза погоды. Сервис помогает составить график тренировок на неделю и автоматически подсказывает, насколько комфортными будут условия в ближайшие три дня.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+![ДЕМО](./assets/demo.gif)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Основные возможности
 
-## Learn More
+* **Недельное расписание и календарь:** удобное планирование тренировок с привязкой ко дням недели и наглядным отображением в календаре.
+* **Умные погодные рекомендации:** интеграция с прогнозом погоды на **3 дня вперёд** с автоматической оценкой условий для бега:
+  * 🟢 **Отличное время** — комфортная температура и отсутствие неблагоприятных осадков.
+  * 🟡 **Стоит быть осторожным** — ветер, высокая влажность, жара или лёгкие осадки.
+  * 🔴 **Лучше перенести** — сильный дождь, гроза, гололёд или экстремальные температуры.
+* **Локальное сохранение данных:** расписание и выбранная локация сохраняются в браузере, поэтому данные не пропадают после перезагрузки страницы.
+* **Адаптивный интерфейс:** одинаково удобно пользоваться как с компьютера, так и со смартфона.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
