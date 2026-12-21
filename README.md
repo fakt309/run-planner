@@ -7,7 +7,7 @@
 ![shadcn/ui](https://shields.io/badge/UI-shadcn%2Fui-000000?logo=shadcnui&logoColor=white)
 ![Zustand](https://shields.io/badge/State-Zustand-443E38)
 
-🔗 **[Попробовать](https://github.io)**
+🔗 **[Попробовать](https://fakt309.github.io/run-planner/)**
 
 Веб-приложение для планирования еженедельных пробежек с учётом актуального прогноза погоды. Сервис помогает составить график тренировок на неделю и автоматически подсказывает, насколько комфортными будут условия в ближайшие три дня.
 
